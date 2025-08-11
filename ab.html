@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated</title>
+    <style>
+        .container{
+            width: 100vw;
+            height: 80vh;
+            background-color: aquamarine;
+            position: relative;
+
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+            border-radius: 50px;
+            position: absolute;
+            bottom: 0;
+        
+            animation: animateX 3s linear infinite, animateY 1s ease-out infinite alternate ;
+        } 
+        @keyframes animateX{
+            from{
+                right: 0%;
+            }
+            to{
+                right: 100%;
+            }
+
+        }
+        @keyframes animateY{
+            from{
+                top: 0%;
+                
+
+            }
+            to{
+                top: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+
+    </div>
+    
+</body>
+</html>
